@@ -6,5 +6,7 @@ In this project, we were using Terasic DE10-Nano Kit as our FPGA board. Besides,
 2. Convert the synchronous version to asynchronous.
 
 # First stage
+MC14500B is a one-bit microprocessor, which is used for decision-making. Therefore for its work, it needs a few external devices, such as instructions memory, data memory, and a program counter. We implemented each of them in corresponding modules files - program_counter.sv and ram.sv. The MC14500B implementation is contained in icu.sv.
 
-MC14500B is a one-bit microprocessor, which is used for decision-making. Therefore for its work, it needs a few external devices, such as instructions memory, data memory, and a program counter. We implemented each of them, 
+# Second stage
+After the first stage, where the synchronous scheme should be implemented, the goal becomes to transform it into an asynchronous circuit. 
