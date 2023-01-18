@@ -11,5 +11,5 @@ A soft processor is a processor core that can be wholly implemented using logic 
 # MC14500B
 The MC14500B Industrial Control Unit is a one-bit microprocessor designed by Motorola for simple control applications in 1977.
 
-#FPGA
+# FPGA
 A field-programmable gate array is an integrated circuit designed to be configured by a customer or a designer after manufacturing – hence the term field-programmable. That means it can be used to implement custom circuits.
