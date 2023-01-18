@@ -2,4 +2,4 @@
 
 The aim of this project was to create an asynchronous processor for FPGA.
 
-Authors: Mytnyk Oleksiy, Ivan Shevchenko, Shchur Oleksandr
+Authors: Mytnyk Oleksii, Ivan Shevchenko, Shchur Oleksandr
